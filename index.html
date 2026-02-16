@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TikTube · Modern Downloader</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1><i class="fas fa-download"></i> TikTube</h1>
+      <p>Download video dan slide dari YouTube & TikTok dengan mudah</p>
+    </header>
+
+    <div class="mode-switch">
+      <button id="modeYoutube" class="mode-btn active">YouTube</button>
+      <button id="modeTiktok" class="mode-btn">TikTok</button>
+    </div>
+
+    <div class="input-section">
+      <input type="url" id="urlInput" placeholder="Masukkan URL YouTube atau TikTok..." />
+      <button id="processBtn" class="process-btn">Proses <i class="fas fa-arrow-right"></i></button>
+    </div>
+
+    <div class="result-section">
+      <div class="result-box" id="resultBox">
+        <div class="placeholder">Masukkan URL dan tekan Proses</div>
+      </div>
+    </div>
+
+    <div class="download-section">
+      <button id="downloadBtn" class="download-btn" disabled>Unduh <i class="fas fa-download"></i></button>
+    </div>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
